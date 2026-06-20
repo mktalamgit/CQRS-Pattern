@@ -1,0 +1,35 @@
+.product-form {
+  width: 100%;
+}
+
+.form-actions {
+  margin-top: 20px;
+}
+
+.product-form .form-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.product-form .form-control {
+  border-radius: 0.35rem;
+  border: 1px solid #ddd;
+  padding: 0.6rem 0.75rem;
+}
+
+.product-form .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.product-form .form-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.product-form .invalid-feedback {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: #dc3545;
+}

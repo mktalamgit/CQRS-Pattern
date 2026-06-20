@@ -1,0 +1,13 @@
+.table-responsive {
+  border-radius: 0.25rem;
+}
+
+.btn-group-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-group-actions .btn {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+}
