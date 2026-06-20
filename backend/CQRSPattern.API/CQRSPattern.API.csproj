@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+    <PackageReference Include="MediatR" Version="10.0.1" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../CQRSPattern.Application/CQRSPattern.Application.csproj" />
+    <ProjectReference Include="../CQRSPattern.Infrastructure/CQRSPattern.Infrastructure.csproj" />
+    <ProjectReference Include="../CQRSPattern.Domain/CQRSPattern.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
